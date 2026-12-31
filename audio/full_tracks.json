@@ -1,0 +1,458 @@
+{
+ "1": {
+  "no": 1,
+  "file": "audio/lec1-full.mp3",
+  "durationSec": 568.64,
+  "durationFfprobe": 568.644,
+  "bytes": 4549890,
+  "format": {
+   "codec": "mp3",
+   "sampleRate": 44100,
+   "channels": 1,
+   "bitrate": "64k"
+  },
+  "gapSec": 0.35,
+  "slides": [
+   {
+    "id": "s01",
+    "startSec": 0.0,
+    "endSec": 41.07
+   },
+   {
+    "id": "s02",
+    "startSec": 41.07,
+    "endSec": 91.97
+   },
+   {
+    "id": "s03",
+    "startSec": 91.97,
+    "endSec": 141.18
+   },
+   {
+    "id": "s04",
+    "startSec": 141.18,
+    "endSec": 189.52
+   },
+   {
+    "id": "s05",
+    "startSec": 189.52,
+    "endSec": 233.92
+   },
+   {
+    "id": "s06",
+    "startSec": 233.92,
+    "endSec": 280.84
+   },
+   {
+    "id": "s07",
+    "startSec": 280.84,
+    "endSec": 328.42
+   },
+   {
+    "id": "s08",
+    "startSec": 328.42,
+    "endSec": 378.29
+   },
+   {
+    "id": "s09",
+    "startSec": 378.29,
+    "endSec": 430.29
+   },
+   {
+    "id": "s10",
+    "startSec": 430.29,
+    "endSec": 473.32
+   },
+   {
+    "id": "s11",
+    "startSec": 473.32,
+    "endSec": 521.48
+   },
+   {
+    "id": "s12",
+    "startSec": 521.48,
+    "endSec": 568.64
+   }
+  ]
+ },
+ "2": {
+  "no": 2,
+  "file": "audio/lec2-full.mp3",
+  "durationSec": 570.09,
+  "durationFfprobe": 570.093,
+  "bytes": 4561384,
+  "format": {
+   "codec": "mp3",
+   "sampleRate": 44100,
+   "channels": 1,
+   "bitrate": "64k"
+  },
+  "gapSec": 0.35,
+  "slides": [
+   {
+    "id": "s01",
+    "startSec": 0.0,
+    "endSec": 47.54
+   },
+   {
+    "id": "s02",
+    "startSec": 47.54,
+    "endSec": 92.62
+   },
+   {
+    "id": "s03",
+    "startSec": 92.62,
+    "endSec": 142.09
+   },
+   {
+    "id": "s04",
+    "startSec": 142.09,
+    "endSec": 185.89
+   },
+   {
+    "id": "s05",
+    "startSec": 185.89,
+    "endSec": 229.7
+   },
+   {
+    "id": "s06",
+    "startSec": 229.7,
+    "endSec": 273.43
+   },
+   {
+    "id": "s07",
+    "startSec": 273.43,
+    "endSec": 326.75
+   },
+   {
+    "id": "s08",
+    "startSec": 326.75,
+    "endSec": 379.62
+   },
+   {
+    "id": "s09",
+    "startSec": 379.62,
+    "endSec": 423.27
+   },
+   {
+    "id": "s10",
+    "startSec": 423.27,
+    "endSec": 466.99
+   },
+   {
+    "id": "s11",
+    "startSec": 466.99,
+    "endSec": 520.07
+   },
+   {
+    "id": "s12",
+    "startSec": 520.07,
+    "endSec": 570.09
+   }
+  ]
+ },
+ "3": {
+  "no": 3,
+  "file": "audio/lec3-full.mp3",
+  "durationSec": 577.0,
+  "durationFfprobe": 577.004,
+  "bytes": 4616764,
+  "format": {
+   "codec": "mp3",
+   "sampleRate": 44100,
+   "channels": 1,
+   "bitrate": "64k"
+  },
+  "gapSec": 0.35,
+  "slides": [
+   {
+    "id": "s01",
+    "startSec": 0.0,
+    "endSec": 42.78
+   },
+   {
+    "id": "s02",
+    "startSec": 42.78,
+    "endSec": 95.27
+   },
+   {
+    "id": "s03",
+    "startSec": 95.27,
+    "endSec": 141.26
+   },
+   {
+    "id": "s04",
+    "startSec": 141.26,
+    "endSec": 186.78
+   },
+   {
+    "id": "s05",
+    "startSec": 186.78,
+    "endSec": 236.46
+   },
+   {
+    "id": "s06",
+    "startSec": 236.46,
+    "endSec": 287.56
+   },
+   {
+    "id": "s07",
+    "startSec": 287.56,
+    "endSec": 338.09
+   },
+   {
+    "id": "s08",
+    "startSec": 338.09,
+    "endSec": 382.71
+   },
+   {
+    "id": "s09",
+    "startSec": 382.71,
+    "endSec": 431.63
+   },
+   {
+    "id": "s10",
+    "startSec": 431.63,
+    "endSec": 478.05
+   },
+   {
+    "id": "s11",
+    "startSec": 478.05,
+    "endSec": 529.86
+   },
+   {
+    "id": "s12",
+    "startSec": 529.86,
+    "endSec": 577.0
+   }
+  ]
+ },
+ "4": {
+  "no": 4,
+  "file": "audio/lec4-full.mp3",
+  "durationSec": 553.16,
+  "durationFfprobe": 553.162,
+  "bytes": 4425965,
+  "format": {
+   "codec": "mp3",
+   "sampleRate": 44100,
+   "channels": 1,
+   "bitrate": "64k"
+  },
+  "gapSec": 0.35,
+  "slides": [
+   {
+    "id": "s01",
+    "startSec": 0.0,
+    "endSec": 36.55
+   },
+   {
+    "id": "s02",
+    "startSec": 36.55,
+    "endSec": 75.36
+   },
+   {
+    "id": "s03",
+    "startSec": 75.36,
+    "endSec": 121.27
+   },
+   {
+    "id": "s04",
+    "startSec": 121.27,
+    "endSec": 171.86
+   },
+   {
+    "id": "s05",
+    "startSec": 171.86,
+    "endSec": 218.07
+   },
+   {
+    "id": "s06",
+    "startSec": 218.07,
+    "endSec": 270.96
+   },
+   {
+    "id": "s07",
+    "startSec": 270.96,
+    "endSec": 321.22
+   },
+   {
+    "id": "s08",
+    "startSec": 321.22,
+    "endSec": 362.37
+   },
+   {
+    "id": "s09",
+    "startSec": 362.37,
+    "endSec": 415.99
+   },
+   {
+    "id": "s10",
+    "startSec": 415.99,
+    "endSec": 461.45
+   },
+   {
+    "id": "s11",
+    "startSec": 461.45,
+    "endSec": 507.24
+   },
+   {
+    "id": "s12",
+    "startSec": 507.24,
+    "endSec": 553.16
+   }
+  ]
+ },
+ "5": {
+  "no": 5,
+  "file": "audio/lec5-full.mp3",
+  "durationSec": 582.82,
+  "durationFfprobe": 582.824,
+  "bytes": 4663366,
+  "format": {
+   "codec": "mp3",
+   "sampleRate": 44100,
+   "channels": 1,
+   "bitrate": "64k"
+  },
+  "gapSec": 0.35,
+  "slides": [
+   {
+    "id": "s01",
+    "startSec": 0.0,
+    "endSec": 47.41
+   },
+   {
+    "id": "s02",
+    "startSec": 47.41,
+    "endSec": 101.12
+   },
+   {
+    "id": "s03",
+    "startSec": 101.12,
+    "endSec": 151.27
+   },
+   {
+    "id": "s04",
+    "startSec": 151.27,
+    "endSec": 199.01
+   },
+   {
+    "id": "s05",
+    "startSec": 199.01,
+    "endSec": 247.28
+   },
+   {
+    "id": "s06",
+    "startSec": 247.28,
+    "endSec": 295.25
+   },
+   {
+    "id": "s07",
+    "startSec": 295.25,
+    "endSec": 343.95
+   },
+   {
+    "id": "s08",
+    "startSec": 343.95,
+    "endSec": 392.08
+   },
+   {
+    "id": "s09",
+    "startSec": 392.08,
+    "endSec": 442.43
+   },
+   {
+    "id": "s10",
+    "startSec": 442.43,
+    "endSec": 493.09
+   },
+   {
+    "id": "s11",
+    "startSec": 493.09,
+    "endSec": 541.13
+   },
+   {
+    "id": "s12",
+    "startSec": 541.13,
+    "endSec": 582.82
+   }
+  ]
+ },
+ "6": {
+  "no": 6,
+  "file": "audio/lec6-full.mp3",
+  "durationSec": 607.75,
+  "durationFfprobe": 607.754,
+  "bytes": 4862733,
+  "format": {
+   "codec": "mp3",
+   "sampleRate": 44100,
+   "channels": 1,
+   "bitrate": "64k"
+  },
+  "gapSec": 0.35,
+  "slides": [
+   {
+    "id": "s01",
+    "startSec": 0.0,
+    "endSec": 36.82
+   },
+   {
+    "id": "s02",
+    "startSec": 36.82,
+    "endSec": 93.06
+   },
+   {
+    "id": "s03",
+    "startSec": 93.06,
+    "endSec": 146.8
+   },
+   {
+    "id": "s04",
+    "startSec": 146.8,
+    "endSec": 196.97
+   },
+   {
+    "id": "s05",
+    "startSec": 196.97,
+    "endSec": 256.35
+   },
+   {
+    "id": "s06",
+    "startSec": 256.35,
+    "endSec": 310.26
+   },
+   {
+    "id": "s07",
+    "startSec": 310.26,
+    "endSec": 357.01
+   },
+   {
+    "id": "s08",
+    "startSec": 357.01,
+    "endSec": 402.6
+   },
+   {
+    "id": "s09",
+    "startSec": 402.6,
+    "endSec": 449.75
+   },
+   {
+    "id": "s10",
+    "startSec": 449.75,
+    "endSec": 504.42
+   },
+   {
+    "id": "s11",
+    "startSec": 504.42,
+    "endSec": 558.01
+   },
+   {
+    "id": "s12",
+    "startSec": 558.01,
+    "endSec": 607.75
+   }
+  ]
+ }
+}
