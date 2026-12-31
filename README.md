@@ -97,6 +97,8 @@ LD_LIBRARY_PATH=/workspace/.pw-libs/usr/lib/x86_64-linux-gnu python3 /workspace/
 - `qa/kaist_us_bar_torts/slides/check_overflow.py` — 72장 슬라이드 HTML의 넘침·푸터 침범·헤더 겹침 자동 검사 (72/72 OK)
 - `qa/kaist_us_bar_torts/slides/contact_lec{1..6}.png` — 강의별 12장 콘택트시트(육안 검수)
 - `qa/kaist_us_bar_torts/qa_portal.py` (Playwright) — 데스크톱 1440×900 / 모바일 375×812에서 홈(6강 카드·로고·PDF·검색·치트시트 링크) · 1~6강 탭 전환(각 강의 오디오 소스·duration ≈ 실측값·슬라이드 12장·PDF 링크) · 뷰어(재생·칩 점프·사이드 검색·이전/다음·배속·자막·전체 화면 `F`/`Esc`·시크 동기화·딥링크 `#/lec6/12`) · PDF 자료실(6종 + 치트시트) · 통짜 MP3 6개 HTTP 200(`audio/mpeg`) · 슬라이드 72장 200 · PDF 7종 200(`application/pdf`) · Range 206 · 콘솔/페이지 오류 0 · 4xx/5xx 0 · 가로 넘침 0을 검사합니다.
+- **QA 결과:** 로컬(Range 서버) **246/246 PASS** · **Vercel 라이브 246/246 PASS** · **GitHub Pages 라이브 246/246 PASS** (데스크톱 1440×900 + 모바일 375×812 각각, 콘솔/페이지 오류 0 · 4xx/5xx 0 · 가로 넘침 0)
+- 대표 캡처: `downloads/kaist-us-bar-torts-desktop.png` · `downloads/kaist-us-bar-torts-mobile.png` · `downloads/kaist-us-bar-torts-slide.png`
 - 리포트: `qa/kaist_us_bar_torts/report_{local,vercel,pages}.json`
 
 ## 참고
